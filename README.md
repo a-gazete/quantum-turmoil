@@ -53,7 +53,7 @@ This is about telling that infinitely fertile field of quanta what to compute â€
 <p align="right" style="margin-left: 15%;">
 <span style="color: purple !important; font-weight: bold; font-style: italic;">
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;By saying "Light is the postman / info-bringer", we are not subscribing, to any esoteric or mystical interpretation of light as a divine wisdom-bringer, an illuminator, or some universal force that delivers things to us.
-Just as we're not subscribing to the idea/belief of the universe as a creator or wish-granting entity. We see light as a phenomenon created by God, just as the universe itself is. We make such distinction also in <a href="https://a-gazete.github.io/wish-granting-universe/" target="_blank">here</a>.
+Just as we're not subscribing to the idea/belief of the universe as a creator or wish-granting entity. We see light as a phenomenon created by God, just as the universe itself is. We make this distinction also in <a href="https://a-gazete.github.io/wish-granting-universe/" target="_blank">here</a>.
 </span>
 </p>
 
