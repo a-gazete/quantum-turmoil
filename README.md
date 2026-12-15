@@ -36,7 +36,7 @@ Big Data and AI. Computing capacity will transform them big too, both of which a
 
 
 
-### But then there is quantum technology
+### But Then There is Quantum Technology
 
 
 .. and that's a whole different ball game. Quantum technology breaks that barrier of sequential, one-at-a-time states in subatomic particles in the quanta level.
