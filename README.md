@@ -80,7 +80,7 @@ For such a major/impactful technology – there is also the heavy control and fi
 
 So, the subatomic level is a world of anything and everything altogether at once. It is like a huge, wide, infinite plate of all things and possibilities we can ever think of, there and ready. (Plate: everything we can imagine, let alone see, perceive or think of, all at equal and reachable distances from us.) All ours to discover and harness. For us to discover and take. And quantum technologies are gradually attaining that field. That infinitely fertile field where anything and everything can be accessed in no time.
 
-Today's world is "geared" for the supraatomic world and the fastest possible (electromagnetic) speed within it. But when the world of quanta is unleashed (not "if the world of quanta is unleashed" anymore – we've passed that), the Earth will shake.
+Today's world is "geared" for the supraatomic world and the fastest possible (electromagnetic) speed within it. But when the world of quanta is [unleashed](unleashed.md) (not "if the world of quanta is unleashed" anymore – we've passed that), the Earth will shake.
 
 Those security systems for one – to give a "tangible" example – banks, healthcare systems, private wallets, cryptocurrencies, ..  virtually anything involving your private information at the electronic level – could be severely compromised. With quantum technologies to come, today's digital security systems are like glass walls that you can see through and crack with your little finger.
 
