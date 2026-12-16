@@ -75,7 +75,7 @@ So again - quantum computing still bears the problem of picking the right soluti
 There also are non-technical concerns of bringing quantum technology into our life.
 
 
-Let's recall one thing. Technology and technology alone is the force that changes people's way of life. Not the governments, not the secret services, not the secret/esoteric/religious groups. They change people's perceptions but the way of living is the technology's. Governments and secret formations know, manipulate, hold and gradually release technology. They control it. They use the technology as a form of power, which is what it is. Now we have quantum technology. ((AYSE: examples of tech shifts – like the steam engine  ))
+Let's recall one thing. Technology and technology alone is the force that changes people's way of life. Not the governments, not the secret services, not the secret/esoteric/religious groups. They change people's perceptions but the way of living is the technology's. Governments and secret formations know, manipulate, hold and gradually release technology. They control it. They use the technology as a form of power, which is what it is. Now we have quantum technology. The steam engine was another, so were transistors (not the computers - no, transistors), .. I'm pretty sure the wheel belongs on that list as well.
 
 As we mentioned above, the current state of quantum technology/computing bears concerns on its applicability: 
 not any feasible for widespread use right now.
