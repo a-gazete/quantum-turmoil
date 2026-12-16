@@ -100,3 +100,13 @@ Those wars, so many things happening so quickly one after the other. In human hi
 We shouldn't be scared. Things must be under control, otherwise things would have been a whole lot worse. Behind the scenes, things are controlled. Negotiations are made things are finding their places. All sides, good and bad, are probing. Things are being balanced. Everybody is finding and getting and holding a corner on this. When it's time, the technologies will be injected into life in a way the populations can take and absorb without freaking out. We shouldn't be concerned any more than we should. But then there is this.
 
 So – is it because all these highly unsettling things are happening in the world these days? Is it because of a major shift that this new technology is bringing about? The author of this article thinks yes – it has a big part in all the current world events.
+
+### One Final Note.. 
+
+..on the nature of this discussion: Some of the arguments presented here, particularly those concerning what the fertile world of quanta might offer, its seemingly infinite possibilities, and the relationship between the subatomic and supraatomic worlds, are philosophical interpretations and extrapolations rather than conclusions established by current scientific findings.
+
+I am not an expert in quantum physics, and I do not claim that these interpretations represent established scientific knowledge. They are ideas I have explored while trying to make sense of the subject and its broader implications.
+
+I would therefore genuinely welcome readers, especially those with expertise in quantum physics and quantum computing, to point out any scientific misconceptions, incorrect assumptions, unsupported arguments, or differences in interpretation they may find in this article. Please don't hesitate to challenge my reasoning directly.
+
+Exploring an idea should also mean being open to discovering where that idea might be wrong.
