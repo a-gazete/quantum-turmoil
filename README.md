@@ -105,7 +105,7 @@ So – is it because all these highly unsettling things are happening in the wor
 
 ..on the nature of this discussion: Some of the arguments presented here, particularly those concerning what the fertile world of quanta might offer, its seemingly infinite possibilities, and the relationship between the subatomic and supraatomic worlds, are philosophical interpretations and extrapolations rather than conclusions established by current scientific findings.
 
-I am not an expert in quantum physics, and I do not claim that these interpretations represent established scientific knowledge. They are ideas I have explored while trying to make sense of the subject and its broader implications.
+I am not an expert in quantum physics, and I do not claim that these interpretations represent established scientific knowledge. They are ideas I have explored while trying to make sense of the subject and its broader implications, and I believe they are sound. 
 
 I would therefore genuinely welcome readers, especially those with expertise in quantum physics and quantum computing, to point out any scientific misconceptions, incorrect assumptions, unsupported arguments, or differences in interpretation they may find in this article. Please don't hesitate to challenge my reasoning directly.
 
